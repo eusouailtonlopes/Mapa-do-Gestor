@@ -1,0 +1,1142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0b1020" />
+  <title>Mapa do Gestor (PDF) — Organize seu negócio em 7–30 dias</title>
+  <meta name="description" content="Mapa do Gestor (PDF) — método simples para organizar seu negócio em 7–30 dias. Apenas R$ 19,90. Templates, ganchos e follow-up inclusos." />
+
+  <style>
+    :root{
+      --bg0:#070A14;
+      --bg1:#0b1020;
+      --card: rgba(255,255,255,.06);
+      --card2: rgba(255,255,255,.08);
+      --stroke: rgba(255,255,255,.10);
+      --stroke2: rgba(255,255,255,.14);
+      --txt: rgba(255,255,255,.92);
+      --muted: rgba(255,255,255,.68);
+      --muted2: rgba(255,255,255,.52);
+      --accent1:#8B5CF6;
+      --accent2:#22D3EE;
+      --accent3:#34D399;
+      --shadow: 0 20px 60px rgba(0,0,0,.55);
+      --shadow2: 0 10px 40px rgba(0,0,0,.35);
+      --radius: 22px;
+      --radius2: 16px;
+      --max: 1140px;
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      color:var(--txt);
+      background:
+        radial-gradient(1200px 700px at 20% 10%, rgba(139,92,246,.22), transparent 60%),
+        radial-gradient(900px 600px at 80% 10%, rgba(34,211,238,.18), transparent 55%),
+        radial-gradient(1100px 700px at 40% 90%, rgba(52,211,153,.12), transparent 60%),
+        linear-gradient(180deg, var(--bg0), var(--bg1));
+      font: 16px/1.45 ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial;
+      letter-spacing: .2px;
+      overflow-x:hidden;
+    }
+    a{color:inherit; text-decoration:none}
+    .wrap{max-width:var(--max); margin:0 auto; padding:0 20px}
+    .progress{
+      position:fixed; top:0; left:0;
+      height:3px; width:0%;
+      background: linear-gradient(90deg, var(--accent1), var(--accent2), var(--accent3));
+      z-index:9999;
+      box-shadow: 0 10px 30px rgba(34,211,238,.25);
+    }
+
+    .pill{
+      display:inline-flex; gap:10px; align-items:center;
+      padding:10px 14px;
+      border:1px solid var(--stroke);
+      background:linear-gradient(180deg, rgba(255,255,255,.08), rgba(255,255,255,.03));
+      border-radius: 999px;
+      box-shadow: 0 10px 30px rgba(0,0,0,.25);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      color:var(--muted);
+      font-size:13px;
+      white-space: nowrap;
+    }
+    .dot{
+      width:10px; height:10px; border-radius:999px;
+      background: linear-gradient(90deg, var(--accent1), var(--accent2));
+      box-shadow: 0 0 0 4px rgba(139,92,246,.12);
+    }
+
+    header{
+      position:sticky; top:0; z-index:1000;
+      border-bottom:1px solid rgba(255,255,255,.08);
+      background: linear-gradient(180deg, rgba(7,10,20,.75), rgba(7,10,20,.30));
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+    .nav{
+      display:flex; align-items:center; justify-content:space-between;
+      padding:14px 0;
+      gap:16px;
+    }
+    .brand{
+      display:flex; align-items:center; gap:12px;
+      min-width: 220px;
+    }
+    .logo{
+      width:42px; height:42px; border-radius:14px;
+      background: radial-gradient(circle at 30% 30%, rgba(34,211,238,.6), rgba(139,92,246,.35) 50%, rgba(255,255,255,.06));
+      border:1px solid rgba(255,255,255,.14);
+      box-shadow: 0 18px 50px rgba(0,0,0,.45);
+      position:relative;
+      overflow:hidden;
+    }
+    .logo:after{
+      content:"";
+      position:absolute; inset:-30%;
+      background: conic-gradient(from 120deg, rgba(34,211,238,.55), rgba(139,92,246,.55), rgba(52,211,153,.45), rgba(34,211,238,.55));
+      animation: spin 10s linear infinite;
+      opacity:.55;
+      filter: blur(1px);
+    }
+    @keyframes spin {to{transform:rotate(360deg)}}
+    .brand b{font-size:14px; letter-spacing:.6px}
+    .brand small{display:block; color:var(--muted2); font-size:12px; margin-top:2px}
+
+    .menu{
+      display:flex; gap:18px; align-items:center; justify-content:center;
+      flex:1;
+      color:var(--muted);
+      font-size:13px;
+    }
+    .menu a{
+      padding:10px 10px;
+      border-radius:999px;
+      transition: background .2s ease, color .2s ease, transform .2s ease;
+    }
+    .menu a:hover{
+      background: rgba(255,255,255,.06);
+      color: rgba(255,255,255,.86);
+      transform: translateY(-1px);
+    }
+
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center;
+      padding:12px 16px;
+      border-radius: 14px;
+      border:1px solid rgba(255,255,255,.14);
+      background: rgba(255,255,255,.06);
+      color:rgba(255,255,255,.9);
+      font-weight:650;
+      font-size:14px;
+      transition: transform .18s ease, background .18s ease, border-color .18s ease, filter .18s ease;
+      box-shadow: 0 14px 40px rgba(0,0,0,.28);
+      cursor:pointer;
+      user-select:none;
+    }
+    .btn:hover{transform: translateY(-1px); background: rgba(255,255,255,.08); border-color: rgba(255,255,255,.18)}
+    .btn:active{transform: translateY(0px) scale(.99)}
+    .btn.primary{
+      border-color: rgba(34,211,238,.35);
+      background: linear-gradient(90deg, rgba(139,92,246,.88), rgba(34,211,238,.88));
+      box-shadow: 0 18px 55px rgba(34,211,238,.18);
+    }
+    .btn.primary:hover{border-color: rgba(34,211,238,.55); filter:saturate(1.1)}
+    .btn.ghost{
+      background: transparent;
+      border-color: rgba(255,255,255,.12);
+      box-shadow: none;
+      color: var(--muted);
+    }
+
+    /* Hero */
+    .hero{padding:56px 0 18px; position:relative}
+    .hero-grid{
+      display:grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap:26px;
+      align-items:start;
+    }
+    h1{
+      margin:18px 0 10px;
+      font-size: clamp(32px, 4.5vw, 56px);
+      line-height: 1.02;
+      letter-spacing: -1px;
+    }
+    .grad{
+      background: linear-gradient(90deg, rgba(255,255,255,.92), rgba(255,255,255,.82), rgba(34,211,238,.92));
+      -webkit-background-clip:text;
+      background-clip:text;
+      color:transparent;
+    }
+    .lead{
+      margin:0;
+      color: var(--muted);
+      font-size: 16.5px;
+      max-width: 760px;
+    }
+    .meta{
+      margin-top:18px;
+      display:flex;
+      gap:12px;
+      flex-wrap: wrap;
+      align-items:center;
+    }
+    .bullets{
+      margin-top:22px;
+      display:grid;
+      grid-template-columns: repeat(2, minmax(0,1fr));
+      gap:10px;
+    }
+    .bullet{
+      border: 1px solid rgba(255,255,255,.10);
+      background: rgba(255,255,255,.05);
+      border-radius: 16px;
+      padding:12px 12px;
+      display:flex;
+      gap:10px;
+      align-items:flex-start;
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+    }
+    .bullet i{
+      width:28px; height:28px; border-radius:10px;
+      display:inline-flex; align-items:center; justify-content:center;
+      background: rgba(255,255,255,.07);
+      border:1px solid rgba(255,255,255,.12);
+      margin-top:1px;
+      flex:0 0 auto;
+    }
+    .bullet b{display:block; font-size:13.5px}
+    .bullet span{display:block; color:var(--muted2); font-size:12.5px; margin-top:2px}
+
+    /* Glass Card */
+    .card{
+      border-radius: var(--radius);
+      border:1px solid rgba(255,255,255,.12);
+      background: linear-gradient(180deg, rgba(255,255,255,.08), rgba(255,255,255,.04));
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      overflow:hidden;
+      position:relative;
+    }
+    .inner{padding:18px}
+    .divider{height:1px; background: rgba(255,255,255,.08); margin:10px 0}
+    .micro{color: var(--muted2); font-size: 12.2px; line-height:1.35}
+
+    /* Price card */
+    .price{
+      display:flex; align-items:flex-end; justify-content:space-between; gap:14px;
+      padding:18px;
+      border-bottom:1px solid rgba(255,255,255,.10);
+      background: radial-gradient(900px 220px at 50% 0%, rgba(34,211,238,.18), transparent 65%);
+    }
+    .price h3{margin:0; font-size:16px}
+    .price .tag{
+      font-size:12px; color:rgba(255,255,255,.75);
+      border:1px solid rgba(255,255,255,.14);
+      background: rgba(255,255,255,.06);
+      padding:6px 10px; border-radius: 999px;
+    }
+    .money{display:flex; align-items:baseline; gap:10px; margin-top:8px}
+    .money b{font-size: 38px; letter-spacing: -1px}
+    .money small{color: var(--muted2)}
+    .incl{display:grid; gap:10px; padding:16px 18px 6px}
+    .line{display:flex; gap:10px; align-items:flex-start; color: rgba(255,255,255,.84); font-size: 13.5px}
+    .check{
+      width:18px; height:18px; border-radius:6px;
+      background: linear-gradient(90deg, rgba(52,211,153,.85), rgba(34,211,238,.85));
+      box-shadow: 0 14px 30px rgba(34,211,238,.12);
+      position:relative; flex:0 0 auto; margin-top:2px;
+    }
+    .check:after{
+      content:"";
+      position:absolute;
+      left:5px; top:4px;
+      width:7px; height:4px;
+      border-left:2px solid rgba(10,15,30,.9);
+      border-bottom:2px solid rgba(10,15,30,.9);
+      transform: rotate(-45deg);
+    }
+    .cta{padding: 14px 18px 18px; display:grid; gap:10px}
+
+    /* Book mockup */
+    .mockwrap{display:grid; gap:12px;}
+    .bookStage{
+      perspective: 1100px;
+      width:100%;
+      min-height: 360px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:18px;
+    }
+    .book{
+      width:min(320px, 86vw);
+      height:420px;
+      position:relative;
+      transform-style:preserve-3d;
+      transform: rotateY(-18deg) rotateX(8deg);
+      transition: transform .35s ease;
+      filter: drop-shadow(0 35px 55px rgba(0,0,0,.55));
+    }
+    .book:hover{transform: rotateY(-10deg) rotateX(6deg) translateY(-2px)}
+    .cover{
+      position:absolute; inset:0;
+      border-radius: 22px;
+      border:1px solid rgba(255,255,255,.16);
+      background:
+        radial-gradient(700px 280px at 20% 10%, rgba(34,211,238,.22), transparent 60%),
+        radial-gradient(700px 280px at 80% 15%, rgba(139,92,246,.22), transparent 60%),
+        linear-gradient(180deg, rgba(255,255,255,.10), rgba(255,255,255,.03));
+      backdrop-filter: blur(8px);
+      overflow:hidden;
+    }
+    .cover:before{
+      content:"";
+      position:absolute; inset:-40%;
+      background: conic-gradient(from 180deg, rgba(34,211,238,.18), rgba(139,92,246,.22), rgba(52,211,153,.16), rgba(34,211,238,.18));
+      filter: blur(16px);
+      opacity:.75;
+      animation: spin 18s linear infinite;
+    }
+    .cover > *{position:relative}
+    .coverInner{
+      padding:22px;
+      height:100%;
+      display:flex;
+      flex-direction:column;
+      justify-content:space-between;
+    }
+    .badge{
+      display:inline-flex; gap:8px; align-items:center;
+      padding:8px 10px;
+      border-radius:999px;
+      border:1px solid rgba(255,255,255,.14);
+      background: rgba(255,255,255,.06);
+      color: rgba(255,255,255,.80);
+      font-size:12px;
+      width:fit-content;
+    }
+    .title{
+      margin:10px 0 0;
+      font-size: 30px;
+      letter-spacing: -.8px;
+      line-height:1.05;
+    }
+    .subtitle{
+      margin:8px 0 0;
+      color: rgba(255,255,255,.74);
+      font-size: 13.5px;
+      max-width: 260px;
+    }
+    .author{
+      margin-top:12px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:10px;
+      color: rgba(255,255,255,.78);
+      font-size: 12.5px;
+    }
+    .spine{
+      position:absolute; top:10px; bottom:10px; left:-18px;
+      width:36px;
+      transform: rotateY(90deg) translateZ(18px);
+      transform-origin:left;
+      border-radius: 18px;
+      background: linear-gradient(180deg, rgba(255,255,255,.10), rgba(255,255,255,.02));
+      border:1px solid rgba(255,255,255,.10);
+      box-shadow: inset 0 0 0 1px rgba(255,255,255,.05);
+    }
+    .pages{
+      position:absolute; top:12px; bottom:12px; right:-10px;
+      width:22px;
+      transform: rotateY(90deg) translateZ(-11px);
+      transform-origin:right;
+      border-radius: 10px;
+      background: linear-gradient(180deg, rgba(255,255,255,.88), rgba(255,255,255,.72));
+      opacity:.85;
+    }
+    .pages:before{
+      content:"";
+      position:absolute; inset:2px;
+      border-radius: 8px;
+      background: repeating-linear-gradient(
+        180deg,
+        rgba(10,15,30,.06) 0px,
+        rgba(10,15,30,.06) 2px,
+        rgba(255,255,255,.00) 2px,
+        rgba(255,255,255,.00) 7px
+      );
+      opacity:.65;
+    }
+
+    /* Sections */
+    section{padding: 34px 0}
+    .sec-head{
+      display:flex; align-items:flex-end; justify-content:space-between; gap:16px;
+      margin-bottom: 16px;
+    }
+    .sec-head h2{
+      margin:0;
+      font-size: clamp(20px, 2.2vw, 30px);
+      letter-spacing: -.4px;
+    }
+    .sec-head p{
+      margin:0;
+      color: var(--muted);
+      max-width: 640px;
+      font-size: 14.5px;
+    }
+    .grid3{display:grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap:14px}
+    .grid2{display:grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap:14px}
+
+    .mini{
+      padding:16px;
+      border-radius: var(--radius2);
+      border:1px solid rgba(255,255,255,.10);
+      background: rgba(255,255,255,.05);
+      box-shadow: var(--shadow2);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      position:relative;
+      overflow:hidden;
+    }
+    .mini:before{
+      content:"";
+      position:absolute; inset:-50%;
+      background:
+        radial-gradient(circle at 20% 10%, rgba(139,92,246,.20), transparent 55%),
+        radial-gradient(circle at 80% 10%, rgba(34,211,238,.16), transparent 55%),
+        radial-gradient(circle at 40% 90%, rgba(52,211,153,.12), transparent 55%);
+      opacity:.9; pointer-events:none;
+    }
+    .mini > *{position:relative}
+    .mini h3{margin:0 0 6px; font-size:15px}
+    .mini p{margin:0; color:var(--muted); font-size:13.5px}
+
+    /* Counters */
+    .stats{
+      display:grid; grid-template-columns: repeat(4, minmax(0,1fr));
+      gap:14px;
+    }
+    .stat{
+      padding:16px;
+      border-radius: var(--radius2);
+      border:1px solid rgba(255,255,255,.10);
+      background: rgba(255,255,255,.05);
+      box-shadow: var(--shadow2);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      overflow:hidden;
+    }
+    .stat b{display:block; font-size:28px; letter-spacing:-.6px}
+    .stat small{display:block; color:var(--muted2); margin-top:6px; font-size:12.5px}
+    .stat .chip{
+      display:inline-flex; margin-top:10px;
+      padding:6px 10px;
+      border-radius:999px;
+      border:1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.05);
+      color: rgba(255,255,255,.80);
+      font-size:12px;
+      width:fit-content;
+    }
+
+    /* Preview pages */
+    .previews{
+      display:grid; grid-template-columns: repeat(3, minmax(0,1fr));
+      gap:14px;
+    }
+    .page{
+      border-radius: 18px;
+      border:1px solid rgba(255,255,255,.10);
+      background: linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,.03));
+      box-shadow: var(--shadow2);
+      overflow:hidden;
+      position:relative;
+      min-height: 210px;
+    }
+    .page:before{
+      content:"";
+      position:absolute; inset:0;
+      background:
+        radial-gradient(500px 200px at 30% 20%, rgba(34,211,238,.12), transparent 60%),
+        radial-gradient(500px 200px at 80% 25%, rgba(139,92,246,.12), transparent 60%);
+      opacity:.9;
+    }
+    .page .pinner{position:relative; padding:14px}
+    .page .topline{
+      display:flex; align-items:center; justify-content:space-between; gap:12px;
+      color: rgba(255,255,255,.80);
+      font-size:12px;
+    }
+    .skel{
+      margin-top:12px;
+      display:grid;
+      gap:8px;
+    }
+    .bar{
+      height:10px;
+      border-radius:999px;
+      background: rgba(255,255,255,.07);
+      border:1px solid rgba(255,255,255,.08);
+      overflow:hidden;
+      position:relative;
+    }
+    .bar:after{
+      content:"";
+      position:absolute; inset:0;
+      background: linear-gradient(90deg, rgba(255,255,255,.00), rgba(255,255,255,.12), rgba(255,255,255,.00));
+      transform: translateX(-40%);
+      animation: shimmer 2.2s ease-in-out infinite;
+      opacity:.7;
+    }
+    @keyframes shimmer{50%{transform:translateX(140%)}}
+    .bar.w1{width:92%}
+    .bar.w2{width:78%}
+    .bar.w3{width:86%}
+    .bar.w4{width:64%}
+    .bar.w5{width:72%}
+
+    /* Testimonials */
+    .testimonials{
+      display:grid; grid-template-columns: repeat(3, minmax(0,1fr));
+      gap:14px;
+    }
+    .tcard{
+      padding:16px;
+      border-radius: var(--radius2);
+      border:1px solid rgba(255,255,255,.10);
+      background: rgba(255,255,255,.05);
+      box-shadow: var(--shadow2);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+    }
+    .stars{color: rgba(245,158,11,.95); letter-spacing:1px}
+    .tcard p{margin:10px 0 0; color: var(--txt); font-size:13.5px}
+    .who{margin-top:12px; color: var(--muted2); font-size:12.5px; display:flex; justify-content:space-between; gap:10px}
+    .who b{color: rgba(255,255,255,.84); font-weight:650}
+
+    /* Steps */
+    .steps{display:grid; gap:12px}
+    .step{
+      display:flex; gap:12px; align-items:flex-start;
+      padding:16px;
+      border-radius: var(--radius2);
+      border:1px solid rgba(255,255,255,.10);
+      background: rgba(255,255,255,.05);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+    }
+    .num{
+      width:34px; height:34px; border-radius:14px;
+      border:1px solid rgba(255,255,255,.14);
+      background: rgba(255,255,255,.06);
+      display:flex; align-items:center; justify-content:center;
+      color: rgba(255,255,255,.85);
+      font-weight:800;
+      flex:0 0 auto;
+    }
+    .step b{display:block; margin-top:2px}
+    .step span{display:block; color:var(--muted); margin-top:4px; font-size:13.5px}
+
+    /* FAQ */
+    .faq{display:grid; gap:10px}
+    details{
+      border-radius: 16px;
+      border:1px solid rgba(255,255,255,.10);
+      background: rgba(255,255,255,.05);
+      padding:12px 14px;
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+    }
+    summary{
+      cursor:pointer;
+      list-style:none;
+      display:flex; align-items:center; justify-content:space-between;
+      gap:12px;
+      color: rgba(255,255,255,.88);
+      font-weight: 700;
+      font-size: 14px;
+      user-select:none;
+    }
+    summary::-webkit-details-marker{display:none}
+    .chev{
+      width:28px; height:28px; border-radius:12px;
+      display:flex; align-items:center; justify-content:center;
+      border:1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.06);
+      transition: transform .18s ease;
+      flex:0 0 auto;
+      color: rgba(255,255,255,.75);
+    }
+    details[open] .chev{transform: rotate(90deg)}
+    details p{margin:10px 0 0; color: var(--muted); font-size: 13.5px}
+
+    /* Footer CTA */
+    .final{padding: 44px 0 90px}
+    .shine{
+      position:absolute; inset:-40%;
+      background: conic-gradient(from 180deg, rgba(34,211,238,.10), rgba(139,92,246,.12), rgba(52,211,153,.10), rgba(34,211,238,.10));
+      filter: blur(16px);
+      opacity:.75;
+      animation: spin 18s linear infinite;
+      pointer-events:none;
+    }
+
+    /* Smart floating CTA (desktop + mobile) */
+    .floatCta{
+      position:fixed;
+      left:50%;
+      transform: translateX(-50%) translateY(18px);
+      bottom: 18px;
+      z-index: 2200;
+      width:min(980px, calc(100% - 22px));
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:12px;
+      padding:12px 12px;
+      border-radius: 18px;
+      border:1px solid rgba(255,255,255,.12);
+      background: linear-gradient(180deg, rgba(7,10,20,.35), rgba(7,10,20,.85));
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      box-shadow: 0 20px 60px rgba(0,0,0,.55);
+      opacity:0;
+      pointer-events:none;
+      transition: opacity .22s ease, transform .22s ease;
+    }
+    .floatCta.show{
+      opacity:1;
+      pointer-events:auto;
+      transform: translateX(-50%) translateY(0);
+    }
+    .floatLeft{display:flex; flex-direction:column; gap:2px}
+    .floatLeft b{font-size:13px}
+    .floatLeft small{color:var(--muted2); font-size:11.5px}
+    .priceMini{
+      display:inline-flex; align-items:center; gap:8px;
+      padding:7px 10px;
+      border-radius:999px;
+      border:1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.05);
+      color: rgba(255,255,255,.85);
+      font-size:12px;
+      width:fit-content;
+      margin-top:6px;
+    }
+
+    /* Responsive */
+    @media (max-width: 980px){
+      .hero-grid{grid-template-columns: 1fr; gap:16px}
+      .menu{display:none}
+      .bullets{grid-template-columns: 1fr}
+      .grid3{grid-template-columns: 1fr}
+      .grid2{grid-template-columns: 1fr}
+      .stats{grid-template-columns: repeat(2, minmax(0,1fr))}
+      .previews{grid-template-columns: 1fr}
+      .testimonials{grid-template-columns: 1fr}
+      .book{height:400px}
+    }
+    @media (prefers-reduced-motion: reduce){
+      .logo:after, .cover:before, .shine{animation:none}
+      .btn, .menu a, .chev, .book{transition:none}
+      .bar:after{animation:none}
+    }
+  </style>
+</head>
+
+<body>
+  <div class="progress" id="progress"></div>
+
+  <header>
+    <div class="wrap">
+      <div class="nav">
+        <a class="brand" href="#top" aria-label="Voltar ao topo">
+          <div class="logo" aria-hidden="true"></div>
+          <div>
+            <b>MAPA DO GESTOR</b>
+            <small>PDF • método simples • 7–30 dias</small>
+          </div>
+        </a>
+
+        <nav class="menu" aria-label="Navegação">
+          <a href="#beneficios">Benefícios</a>
+          <a href="#preview">Preview</a>
+          <a href="#conteudo">Conteúdo</a>
+          <a href="#prova">Prova</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+
+        <div style="display:flex; gap:10px; align-items:center;">
+          <a class="btn ghost" href="#conteudo">Ver capítulos</a>
+          <!-- CTA TOP -->
+          <a class="btn primary" href="https://go.hotmart.com/W104499687T?dp=1" target="_blank" rel="noopener">Comprar R$ 19,90</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-grid">
+          <div>
+            <span class="pill"><span class="dot"></span> Checklists • templates • aplicação guiada</span>
+            <h1>
+              Organize seu negócio em <span class="grad">7–30 dias</span>
+              com um método simples — sem improviso.
+            </h1>
+            <p class="lead">
+              Um e-book (PDF) para empresários, MEIs, gestores, prestadores de serviço, comércio local, criadores e líderes
+              que querem <b>clareza, rotina e previsibilidade</b> com um sistema leve:
+              <b>prioridade semanal + rotina diária + números mínimos + funil simples + vendas em processo</b>.
+            </p>
+
+            <div class="meta">
+              <span class="pill">⚡ Acesso imediato</span>
+              <span class="pill">📌 15 min/dia</span>
+              <span class="pill">📊 5 números do gestor</span>
+              <span class="pill">💬 Pipeline + follow-up</span>
+            </div>
+
+            <div class="bullets">
+              <div class="bullet"><i>🗺️</i><div><b>Mapa em 1 página</b><span>Visão do negócio + prioridades em minutos.</span></div></div>
+              <div class="bullet"><i>🧩</i><div><b>Rotina simples</b><span>Controle diário + revisão semanal.</span></div></div>
+              <div class="bullet"><i>📈</i><div><b>Marketing leve</b><span>Topo/Meio/Fundo + calendário pronto.</span></div></div>
+              <div class="bullet"><i>💬</i><div><b>Vendas em sistema</b><span>Script, proposta curta e follow-up 7 dias.</span></div></div>
+            </div>
+          </div>
+
+          <aside class="mockwrap">
+            <div class="card">
+              <div class="price" id="checkout">
+                <div>
+                  <h3>Mapa do Gestor (PDF)</h3>
+                  <div class="money">
+                    <small>R$</small><b>19,90</b>
+                    <small>pagamento único</small>
+                  </div>
+                </div>
+                <span class="tag">E-book + bônus</span>
+              </div>
+
+              <div class="incl">
+                <div class="line"><span class="check"></span><div><b>PDF completo</b> com método 7–30 dias + aplicação guiada.</div></div>
+                <div class="line"><span class="check"></span><div><b>Templates</b> (Mapa 1 página + checklists).</div></div>
+                <div class="line"><span class="check"></span><div><b>20 ganchos</b> prontos de conteúdo.</div></div>
+                <div class="line"><span class="check"></span><div><b>Follow-up 7 dias</b> (copiar e colar).</div></div>
+                <div class="divider"></div>
+                <div class="micro">✔ Acesso imediato após confirmação.<br>✔ Funciona para solo ou com time.</div>
+              </div>
+
+              <div class="cta">
+                <!-- CTA CARD -->
+                <a class="btn primary" href="https://go.hotmart.com/W104499687T?dp=1" target="_blank" rel="noopener">Comprar agora por R$ 19,90</a>
+                <a class="btn" href="#preview">Ver preview</a>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="inner">
+                <div class="pill" style="margin-bottom:10px;"><span class="dot"></span> Mockup do PDF</div>
+                <div class="bookStage" aria-label="Mockup do e-book">
+                  <div class="book" id="book">
+                    <div class="spine" aria-hidden="true"></div>
+                    <div class="pages" aria-hidden="true"></div>
+                    <div class="cover">
+                      <div class="coverInner">
+                        <div>
+                          <div class="badge">📘 PDF • método 7–30 dias</div>
+                          <div class="title">Mapa do Gestor</div>
+                          <div class="subtitle">Organize seu negócio com clareza, rotina e números mínimos — sem improviso.</div>
+                        </div>
+                        <div class="author">
+                          <span>Ailton Lopes</span>
+                          <span style="opacity:.9">R$ 19,90</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="micro">Passe o mouse no mockup (desktop) — leve efeito 3D.</div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="beneficios">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="pill"><span class="dot"></span> Clareza • Rotina • Previsibilidade</span>
+            <h2>O que muda quando você para de improvisar</h2>
+          </div>
+          <p>Você não precisa trabalhar mais — precisa de ordem. Um sistema leve que você consegue repetir toda semana.</p>
+        </div>
+
+        <div class="grid3">
+          <div class="mini">
+            <h3>Controle (sem complicar)</h3>
+            <p>Visão do negócio + prioridade única + decisões com segurança.</p>
+          </div>
+          <div class="mini">
+            <h3>Consistência (sem travar)</h3>
+            <p>Rotina diária de 15 min + revisão semanal para evoluir sempre.</p>
+          </div>
+          <div class="mini">
+            <h3>Vendas (com processo)</h3>
+            <p>Leads com próximo passo, proposta curta e follow-up que recupera vendas.</p>
+          </div>
+        </div>
+
+        <div style="height:14px"></div>
+
+        <div class="stats" id="stats">
+          <div class="stat">
+            <b><span class="count" data-target="7">0</span> dias</b>
+            <small>Base pronta: mapa + oferta + rotina mínima</small>
+            <span class="chip">Quickstart</span>
+          </div>
+          <div class="stat">
+            <b><span class="count" data-target="30">0</span> dias</b>
+            <small>Sistema estabilizado: demanda + vendas + ajustes</small>
+            <span class="chip">Execução guiada</span>
+          </div>
+          <div class="stat">
+            <b><span class="count" data-target="15">0</span> min/dia</b>
+            <small>Controle diário sem virar refém do caos</small>
+            <span class="chip">Rotina do gestor</span>
+          </div>
+          <div class="stat">
+            <b><span class="count" data-target="5">0</span> números</b>
+            <small>Métricas mínimas para decidir sem achismo</small>
+            <span class="chip">Clareza</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="preview">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="pill"><span class="dot"></span> Preview</span>
+            <h2>Como é por dentro</h2>
+          </div>
+          <p>Visual limpo, direto e feito para aplicação (checklists + templates). Depois você pode substituir por imagens reais.</p>
+        </div>
+
+        <div class="previews">
+          <div class="page">
+            <div class="pinner">
+              <div class="topline"><b>Mapa do Gestor (1 página)</b><span>Template</span></div>
+              <div class="skel">
+                <div class="bar w1"></div><div class="bar w2"></div><div class="bar w3"></div><div class="bar w4"></div><div class="bar w5"></div>
+              </div>
+            </div>
+          </div>
+          <div class="page">
+            <div class="pinner">
+              <div class="topline"><b>Rotina do Gestor</b><span>Checklist</span></div>
+              <div class="skel">
+                <div class="bar w3"></div><div class="bar w1"></div><div class="bar w2"></div><div class="bar w5"></div><div class="bar w4"></div>
+              </div>
+            </div>
+          </div>
+          <div class="page">
+            <div class="pinner">
+              <div class="topline"><b>Vendas em Sistema</b><span>Script</span></div>
+              <div class="skel">
+                <div class="bar w2"></div><div class="bar w3"></div><div class="bar w1"></div><div class="bar w4"></div><div class="bar w5"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div style="height:14px"></div>
+
+        <div class="mini">
+          <h3>Sem planilhas infinitas</h3>
+          <p>O objetivo é te dar um mapa simples + rotina mínima viável + processo de vendas. O resto vira ajuste por números.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="conteudo">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="pill"><span class="dot"></span> Conteúdo prático</span>
+            <h2>O que vem dentro do e-book</h2>
+          </div>
+          <p>Cada capítulo termina com checklist e tarefa — para você executar, não só ler.</p>
+        </div>
+
+        <div class="steps">
+          <div class="step"><div class="num">1</div><div><b>Diagnóstico rápido</b><span>Identifique o gargalo: oferta, demanda, vendas, operação ou caixa.</span></div></div>
+          <div class="step"><div class="num">2</div><div><b>Mapa do Gestor (1 página)</b><span>As 9 caixas que organizam o negócio e viram plano semanal.</span></div></div>
+          <div class="step"><div class="num">3</div><div><b>Rotina de gestão</b><span>15 min/dia + revisão semanal + pauta de time (se tiver equipe).</span></div></div>
+          <div class="step"><div class="num">4</div><div><b>Oferta e posicionamento</b><span>Oferta em 1 frase, pacotes e prova sem depender de desconto.</span></div></div>
+          <div class="step"><div class="num">5</div><div><b>Marketing simples</b><span>Topo/Meio/Fundo, pilares, calendário 7 dias e CTAs prontos.</span></div></div>
+          <div class="step"><div class="num">6</div><div><b>Vendas em sistema</b><span>Pipeline, script, proposta curta e follow-up de 7 dias.</span></div></div>
+          <div class="step"><div class="num">7</div><div><b>Plano 7–30 dias</b><span>Execução guiada + checklists + kit de manutenção mensal.</span></div></div>
+        </div>
+
+        <div style="height:16px"></div>
+
+        <div class="mini">
+          <h3>Por que custa só R$ 19,90?</h3>
+          <p>Porque a ideia é ser acessível e te colocar em ação rápido: ordem, rotina e números mínimos. O valor está na execução.</p>
+        </div>
+
+        <div style="height:16px"></div>
+
+        <div class="card">
+          <div class="price">
+            <div>
+              <h3>Oferta</h3>
+              <div class="money">
+                <small>R$</small><b>19,90</b>
+                <small>pagamento único</small>
+              </div>
+            </div>
+            <span class="tag">PDF + bônus</span>
+          </div>
+          <div class="incl">
+            <div class="line"><span class="check"></span><div><b>Templates</b> (Mapa + checklists)</div></div>
+            <div class="line"><span class="check"></span><div><b>20 ganchos</b> prontos de conteúdo</div></div>
+            <div class="line"><span class="check"></span><div><b>Follow-up 7 dias</b> (copiar e colar)</div></div>
+            <div class="divider"></div>
+            <div class="micro">✔ Acesso imediato após confirmação de pagamento.</div>
+          </div>
+          <div class="cta">
+            <!-- CTA OFFER -->
+            <a class="btn primary" href="https://go.hotmart.com/W104499687T?dp=1" target="_blank" rel="noopener">Quero o Mapa do Gestor por R$ 19,90</a>
+            <div class="micro">Ao clicar, você vai para o checkout.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="prova">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="pill"><span class="dot"></span> Prova social</span>
+            <h2>O que as pessoas dizem (substitua pelos seus depoimentos reais)</h2>
+          </div>
+          <p>Deixe esses cards prontos — e depois troque os textos por prints/depoimentos reais.</p>
+        </div>
+
+        <div class="testimonials">
+          <div class="tcard">
+            <div class="stars">★★★★★</div>
+            <p>“Eu tava no improviso total. Com o mapa em 1 página eu consegui enxergar a prioridade e parar de correr em círculo.”</p>
+            <div class="who"><span><b>Nome</b> • Segmento</span><span>7 dias</span></div>
+          </div>
+          <div class="tcard">
+            <div class="stars">★★★★★</div>
+            <p>“A rotina semanal de revisão foi o que mudou. Eu parei de trabalhar no escuro e comecei a medir o que importa.”</p>
+            <div class="who"><span><b>Nome</b> • MEI</span><span>30 dias</span></div>
+          </div>
+          <div class="tcard">
+            <div class="stars">★★★★★</div>
+            <p>“O follow-up pronto recuperou vendas que eu perderia. Só isso já pagou o e-book várias vezes.”</p>
+            <div class="who"><span><b>Nome</b> • Serviço</span><span>1 semana</span></div>
+          </div>
+          <div class="tcard">
+            <div class="stars">★★★★★</div>
+            <p>“Finalmente uma forma simples de organizar gestão, marketing e vendas sem planilhas infinitas.”</p>
+            <div class="who"><span><b>Nome</b> • Comércio</span><span>2 semanas</span></div>
+          </div>
+          <div class="tcard">
+            <div class="stars">★★★★★</div>
+            <p>“O calendário de 7 dias me destravou. Eu consegui consistência sem travar pensando em ideia.”</p>
+            <div class="who"><span><b>Nome</b> • Creator</span><span>7 dias</span></div>
+          </div>
+          <div class="tcard">
+            <div class="stars">★★★★★</div>
+            <p>“A proposta curta e o script deram segurança no atendimento. Eu parei de ‘negociar demais’.”</p>
+            <div class="who"><span><b>Nome</b> • Gestor</span><span>30 dias</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="pill"><span class="dot"></span> Dúvidas</span>
+            <h2>FAQ</h2>
+          </div>
+          <p>Respostas rápidas para destravar sua compra.</p>
+        </div>
+
+        <div class="faq">
+          <details>
+            <summary>Isso serve para o meu tipo de negócio? <span class="chev">›</span></summary>
+            <p>Sim. O método é universal: empresa, serviço, comércio local, creators e liderança. Você adapta exemplos, mas mantém o sistema.</p>
+          </details>
+          <details>
+            <summary>Em quanto tempo eu vejo resultado? <span class="chev">›</span></summary>
+            <p>Em 7 dias você monta a base (mapa + rotina + direção). Em 30 dias você estabiliza execução e melhora por números.</p>
+          </details>
+          <details>
+            <summary>Preciso ser bom em marketing? <span class="chev">›</span></summary>
+            <p>Não. Você recebe funil simples, calendário de 7 dias e CTAs prontos para captar conversa.</p>
+          </details>
+          <details>
+            <summary>Como eu recebo o material? <span class="chev">›</span></summary>
+            <p>Você recebe o PDF digital e tem acesso imediato após a confirmação do pagamento.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="final">
+      <div class="wrap">
+        <div class="card" id="finalCta">
+          <div class="shine" aria-hidden="true"></div>
+          <div class="inner">
+            <span class="pill"><span class="dot"></span> Comece hoje</span>
+            <h2 style="margin:10px 0 8px; font-size: clamp(22px, 2.8vw, 36px); letter-spacing:-.6px;">
+              Se você está cansado de improvisar, o <span class="grad">Mapa do Gestor</span> é o jeito mais simples de colocar ordem.
+            </h2>
+            <p style="margin:0; color:var(--muted); font-size:14.5px;">
+              Clareza em 1 página. Rotina mínima viável. Números que importam. Marketing e vendas com processo.
+              Tudo por <b>R$ 19,90</b>.
+            </p>
+
+            <div style="height:14px"></div>
+
+            <!-- CTA FINAL -->
+            <a class="btn primary" href="https://go.hotmart.com/W104499687T?dp=1" target="_blank" rel="noopener">Quero por R$ 19,90</a>
+
+            <div class="divider"></div>
+            <div class="micro">© 2026 • Mapa do Gestor • Ailton Lopes • Uso individual.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Smart floating CTA -->
+  <div class="floatCta" id="floatCta" role="region" aria-label="CTA flutuante">
+    <div class="floatLeft">
+      <b>Mapa do Gestor (PDF)</b>
+      <small>Organize em 7–30 dias • acesso imediato</small>
+      <span class="priceMini">R$ 19,90 • pagamento único</span>
+    </div>
+    <!-- CTA FLUTUANTE -->
+    <a class="btn primary" href="https://go.hotmart.com/W104499687T?dp=1" target="_blank" rel="noopener">Comprar agora</a>
+  </div>
+
+  <script>
+    // Scroll progress
+    const progress = document.getElementById('progress');
+    const setProgress = () => {
+      const h = document.documentElement;
+      const max = h.scrollHeight - h.clientHeight;
+      const p = max > 0 ? (h.scrollTop / max) * 100 : 0;
+      progress.style.width = p.toFixed(2) + "%";
+    };
+    addEventListener("scroll", setProgress, {passive:true});
+    setProgress();
+
+    // Smooth scroll for internal anchors
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', (e) => {
+        const id = a.getAttribute('href');
+        if (!id || id === "#") return;
+        const el = document.querySelector(id);
+        if (!el) return;
+        e.preventDefault();
+        el.scrollIntoView({behavior:"smooth", block:"start"});
+      });
+    });
+
+    // FAQ as accordion
+    const faqDetails = document.querySelectorAll('#faq details');
+    faqDetails.forEach(d => {
+      d.addEventListener('toggle', () => {
+        if (!d.open) return;
+        faqDetails.forEach(other => { if (other !== d) other.open = false; });
+      });
+    });
+
+    // Animated counters (on view)
+    const counters = document.querySelectorAll('.count');
+    const animateCount = (el) => {
+      const target = Number(el.dataset.target || "0");
+      const duration = 900;
+      const start = performance.now();
+      const from = 0;
+
+      const tick = (now) => {
+        const t = Math.min(1, (now - start) / duration);
+        const eased = 1 - Math.pow(1 - t, 3);
+        const val = Math.round(from + (target - from) * eased);
+        el.textContent = val;
+        if (t < 1) requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+    };
+
+    const stats = document.getElementById('stats');
+    let counted = false;
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting && !counted) {
+          counted = true;
+          counters.forEach(animateCount);
+        }
+      });
+    }, {threshold: 0.35});
+    if (stats) io.observe(stats);
+
+    // Smart floating CTA: show after scroll and hide near final section
+    const floatCta = document.getElementById('floatCta');
+    const finalCta = document.getElementById('finalCta');
+
+    const updateFloat = () => {
+      const y = window.scrollY || document.documentElement.scrollTop;
+      const showAfter = 520;
+      const nearBottom = finalCta ? finalCta.getBoundingClientRect().top < (window.innerHeight * 0.8) : false;
+
+      if (y > showAfter && !nearBottom) floatCta.classList.add('show');
+      else floatCta.classList.remove('show');
+    };
+    addEventListener("scroll", updateFloat, {passive:true});
+    updateFloat();
+
+    // Optional: subtle 3D tilt on book (desktop)
+    const book = document.getElementById('book');
+    if (book && window.matchMedia('(pointer:fine)').matches) {
+      const clamp = (n, min, max) => Math.max(min, Math.min(max, n));
+      const onMove = (e) => {
+        const r = book.getBoundingClientRect();
+        const px = (e.clientX - r.left) / r.width;
+        const py = (e.clientY - r.top) / r.height;
+        const ry = clamp((px - 0.5) * 18, -10, 10);
+        const rx = clamp((0.5 - py) * 10, -8, 8);
+        book.style.transform = `rotateY(${(-18 + ry)}deg) rotateX(${(8 + rx)}deg) translateY(-2px)`;
+      };
+      const onLeave = () => { book.style.transform = 'rotateY(-18deg) rotateX(8deg)'; };
+      book.addEventListener('mousemove', onMove);
+      book.addEventListener('mouseleave', onLeave);
+    }
+  </script>
+</body>
+</html>
